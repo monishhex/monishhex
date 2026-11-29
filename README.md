@@ -3,7 +3,7 @@
 <h1 align="center">Hi there, I'm Monish!</h1>
 
 # 💫 About Me:
-<i>🔭 I’m currently working on devloping skills<br><br>🌱 I’m currently learning on AR and VR<br><br>👯 I’m looking to collaborate on Flutter<br><br>💬 Ask me about tech</i>
+<i>🔭 I’m currently working on devloping skills<br><br>🌱 I’m currently learning on react Projects <br><br>💬 Ask me about tech</i>
 
 
 ## 🌐 connect with me:
